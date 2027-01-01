@@ -201,8 +201,8 @@ importers:
         specifier: 0.45.1
         version: 0.45.1
       slug:
-        specifier: 12.0.1
-        version: 12.0.1
+        specifier: 12.0.2
+        version: 12.0.2
     devDependencies:
       '@tryghost/pro-ship':
         specifier: 2.0.5
@@ -1155,8 +1155,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  slug@12.0.1:
-    resolution: {integrity: sha512-p8lJZLw/5GDmxXO3FKjiOYjiBMFGDc+/8DgutoXKqjn8KX7buzbkX1unEavO7T+GHGLTOyeb7VjWTRWpb8wmuQ==}
+  slug@12.0.2:
+    resolution: {integrity: sha512-ASVihwDn1pD5Pa6zNUdEozSDvnwDs5Hkgi3mDd8BI1fTySgAIZHc/B2ll6UVL5h2Cwtq8HEmUFp7lOAE3lX4oQ==}
     hasBin: true
 
   source-map-js@1.3.0:
@@ -1968,7 +1968,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  slug@12.0.1: {}
+  slug@12.0.2: {}
 
   source-map-js@1.3.0: {}
 
